@@ -2,7 +2,7 @@
 @import "tailwindcss";
 
 
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Montserrat:wght@400;700&display=swap');
+@importurl('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Montserrat:wght@400;700&display=swap');
 
 * {
   box-sizing: border-box;
@@ -65,20 +65,4 @@ svg {
   display: flex;
   justify-content: center;
 
-}
-.Link{
-  text-decoration: underline;
-  color: blue;
-  display:flex;
-  justify-content: center;
-  gap:2em ;
-  border: 9px 8px;
-  border-radius: 10px;
-  margin-top: 20px;
-  :hover{
-  color: red;
-  }
-  :active{
-    color:yellow;
-  }
 }
